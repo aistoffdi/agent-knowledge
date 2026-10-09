@@ -1,0 +1,14 @@
+[Unit]
+Description=Telegram bot (%N)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/opt/%N
+ExecStart=/opt/%N/venv/bin/python main.py
+Restart=always
+RestartSec=5
+EnvironmentFile=/opt/%N/.env
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Название проекта</title>
+  <meta name="description" content="Описание для поисковиков — 1-2 предложения.">
+  <meta property="og:title" content="Название проекта">
+  <meta property="og:description" content="Описание.">
+  <meta property="og:type" content="website">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-gray-100 antialiased">
+
+  <header class="max-w-4xl mx-auto px-6 py-10">
+    <nav class="flex items-center justify-between">
+      <span class="font-bold text-xl">Логотип</span>
+      <div class="flex gap-6 text-sm text-gray-300">
+        <a href="#features" class="hover:text-white">Возможности</a>
+        <a href="#contact" class="hover:text-white">Контакты</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="max-w-4xl mx-auto px-6 py-20 text-center">
+      <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight">
+        Заголовок — <span class="text-blue-400">главная польза</span>
+      </h1>
+      <p class="mt-6 text-lg text-gray-400 max-w-2xl mx-auto">
+        Одно предложение: что это и зачем посетителю.
+      </p>
+      <div class="mt-10 flex gap-4 justify-center">
+        <a href="#contact" class="bg-blue-500 hover:bg-blue-400 text-white font-semibold px-8 py-3 rounded-lg">Начать</a>
+        <a href="#features" class="border border-gray-700 hover:border-gray-500 px-8 py-3 rounded-lg font-semibold">Подробнее</a>
+      </div>
+    </section>
+
+    <section id="features" class="max-w-4xl mx-auto px-6 py-16 grid md:grid-cols-3 gap-8">
+      <div class="bg-gray-900 rounded-xl p-6">
+        <h2 class="font-bold text-lg mb-2">Фича 1</h2>
+        <p class="text-gray-400 text-sm">Одно предложение о пользе.</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-6">
+        <h2 class="font-bold text-lg mb-2">Фича 2</h2>
+        <p class="text-gray-400 text-sm">Одно предложение о пользе.</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl p-6">
+        <h2 class="font-bold text-lg mb-2">Фича 3</h2>
+        <p class="text-gray-400 text-sm">Одно предложение о пользе.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="max-w-4xl mx-auto px-6 py-16 text-center">
+    <h2 class="text-2xl font-bold">Связаться</h2>
+    <p class="mt-4 text-gray-400">
+      <a href="https://t.me/username" class="text-blue-400 hover:underline">@username</a>
+      · <a href="mailto:hi@example.com" class="text-blue-400 hover:underline">hi@example.com</a>
+    </p>
+  </footer>
+
+</body>
+</html>
